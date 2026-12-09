@@ -11,7 +11,7 @@
 ![Awesome Chargeback & Dispute Protection](assets/banner.svg)
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Chargeback-Dispute-Protection?style=social)](https://github.com/ishandutta2007/Awesome-Chargeback-Dispute-Protection/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Chargeback-Dispute-Protection?style=social)](https://github.com/ishandutta2007/Awesome-Chargeback-Dispute-Protection/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Chargeback-Dispute-Protection?style=social)](https://github.com/ishandutta2007/Awesome-Chargeback-Dispute-Protection/network/members)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
@@ -151,7 +151,7 @@ Below is a detailed comparison of commercial Chargeback Protection, Pre-Dispute 
 
 ### Top Open-Source Repositories (Ranked by Stars)
 
-| Repository | Stars | Primary Focus & Capabilities | Language / Stack |
+| Repository | GitHub_Stars | Primary Focus & Capabilities | Language / Stack |
 |:---|:---|:---|:---|
 | **[fingerprintjs/fingerprintjs](https://github.com/fingerprintjs/fingerprintjs)** | [![Stars](https://img.shields.io/github/stars/fingerprintjs/fingerprintjs?style=social&color=white)](https://github.com/fingerprintjs/fingerprintjs/stargazers) | 🕵️ Browser fingerprinting library for generating persistent visitor identifiers to detect multi-accounting, bot abuse, and friendly fraud. | TypeScript / JS |
 | **[juspay/hyperswitch](https://github.com/juspay/hyperswitch)** | [![Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers) | 🔀 Fast, modular open-source payments switch with smart routing, 3DS orchestration, and built-in fraud & risk management connectors. | Rust |
