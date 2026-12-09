@@ -8,21 +8,14 @@
 
 <div align="center">
 
+![Awesome Chargeback & Dispute Protection](assets/banner.svg)
 
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub Forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Chargeback-Dispute-Protection?style=social)](https://github.com/ishandutta2007/Awesome-Chargeback-Dispute-Protection/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Chargeback-Dispute-Protection?style=social)](https://github.com/ishandutta2007/Awesome-Chargeback-Dispute-Protection/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -116,7 +109,7 @@ This repository tracks the modern chargeback defense and payment risk stack acro
 
 
 
-> The broader global fraud detection and prevention market is valued at approximately **$40.4 billion** in 2026 and is projected to surge to **$129.4 billion by 2033** (**18.1% CAGR**), with payment fraud representing over **53%** of total volume and first-party friendly fraud projected to account for **28% of global chargebacks**. Card-network infrastructure incumbents (**Visa Verifi**, **Mastercard Ethoca**, **Stripe**) anchor pre-dispute rails, enterprise AI identity networks (**Forter**, **Riskified**, **Signifyd**) dominate checkout guarantees, and open-source risk tooling (**Hyperswitch**, **FingerprintJS**, **Kill Bill**, **OpenBB**, **dispute-agent**) enables teams to build transparent, self-hosted fraud and dispute pipelines.
+> The broader global fraud detection and prevention market is valued at approximately **$40.4 billion** in 2026 and is projected to surge to **$129.4 billion by 2033** (**18.1% CAGR**), with payment fraud representing over **53%** of total volume and first-party friendly fraud projected to account for **28% of global chargebacks**. **Market Structure:** The sector is **moderately concentrated** at the core network and enterprise-guarantee layer—where card-network incumbents (**Visa Verifi**, **Mastercard Ethoca**, **Stripe**) and enterprise AI networks (**Forter**, **Riskified**, **Signifyd**) control primary issuer rails—while remaining **fragmented** across specialized alert resellers, representment automation tools, and open-source risk stacks (**Hyperswitch**, **FingerprintJS**, **Kill Bill**).
 
 
 
@@ -151,3 +144,47 @@ Below is a detailed comparison of commercial Chargeback Protection, Pre-Dispute 
 | **[Signifyd](https://www.signifyd.com)** | **$1.34B Valuation** ($390M+ raised, Series E unicorn) | ✅ Guaranteed Fraud Protection with 100% financial liability shift on approved orders plus automated friendly-fraud representment. | Shopify, Magento, BigCommerce, Salesforce Commerce Cloud, Stripe, Adyen | **Starts ~$1,500/mo** (BigCommerce/SFCC) or **~$1,000/yr** base + **~0.8% of approved GMV** ($0 on declined) | **14- to 30-day free trial** on Shopify/BigCommerce app installs (protection % applies after trial) |
 
 | **[Riskified](https://www.riskified.com)** | **~$800M–$1B+ Public Market Cap** (NYSE: RSKD) | 🤖 Enterprise e-commerce fraud & policy abuse platform offering Chargeback Guarantee, PSD2 optimization, and AI Agent Intelligence. | Shopify Plus, Salesforce, Magento, SAP Commerce, Adyen, Stripe, Worldpay | **Performance-based % of guaranteed GMV** (Pay only on approved orders; custom enterprise quote) | **0-day free trial / no free tier**; free to install on Shopify, but requires sales consultation & approval-uplift benchmark |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Stars | Primary Focus & Capabilities | Language / Stack |
+|:---|:---|:---|:---|
+| **[fingerprintjs/fingerprintjs](https://github.com/fingerprintjs/fingerprintjs)** | [![Stars](https://img.shields.io/github/stars/fingerprintjs/fingerprintjs?style=social&color=white)](https://github.com/fingerprintjs/fingerprintjs/stargazers) | 🕵️ Browser fingerprinting library for generating persistent visitor identifiers to detect multi-accounting, bot abuse, and friendly fraud. | TypeScript / JS |
+| **[juspay/hyperswitch](https://github.com/juspay/hyperswitch)** | [![Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers) | 🔀 Fast, modular open-source payments switch with smart routing, 3DS orchestration, and built-in fraud & risk management connectors. | Rust |
+| **[killbill/killbill](https://github.com/killbill/killbill)** | [![Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers) | 💳 Open-source subscription billing and payment platform with plugin architecture for payment gateways, chargeback tracking, and dunning. | Java |
+| **[stripe/stripe-cli](https://github.com/stripe/stripe-cli)** | [![Stars](https://img.shields.io/github/stars/stripe/stripe-cli?style=social&color=white)](https://github.com/stripe/stripe-cli/stargazers) | ⚡ Official CLI for testing Stripe webhooks, simulating dispute/chargeback lifecycle events (`charge.dispute.created`), and local debugging. | Go |
+| **[apache/fineract](https://github.com/apache/fineract)** | [![Stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers) | 🏦 Core financial services platform supporting transaction ledgers, audit trails, and dispute/reconciliation workflows. | Java |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Chargeback-Dispute-Protection&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Chargeback-Dispute-Protection&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Chargeback & Dispute Protection**! 🙏
+
+If this curated directory helped you evaluate pre-dispute alert networks, fraud guarantees, or open-source payment risk tools:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize your own payment risk stack
+- 📢 **Share** it with your FinTech, e-commerce, and risk engineering teams
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and updates!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please feel free to submit a Pull Request to add new commercial platforms, open-source fraud/dispute repositories, or updated pricing and VAMP/CE 3.0 benchmarks.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, valuations, and free-tier/trial details are compiled from public sources and vendor documentation for informational purposes and may change over time. Always verify current rates directly with the respective provider.
